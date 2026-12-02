@@ -32,6 +32,22 @@ export const projects = [
     video: '/assets/Interview_AI.mp4',
     github: 'https://github.com/Mohit555000/Interview_Platform_FullStack_AI',
     live: 'https://interview-platform-full-stack-ai-u3.vercel.app/',
+  },
+  {
+    id: 2,
+    title: 'Youtube-Data-Pipeline',
+    description: 'An end-to-end YouTube trending data pipeline on AWS using the Medallion Architecture (Bronze, Silver, Gold). It ingests trending video data from the YouTube Data API plus static reference datasets, validates data quality, and produces analytics-ready datasets.',
+    tags: ['AWS S3', 'AWS Lambda', 'AWS Glue', 'Apache Spark', 'Athena', 'SNS', 'Step Functions'],
+    color: 'from-red-400 to-red-600',
+    github: 'https://github.com/Mohit555000/Youtube-Data-Pipeline',
+  },
+  {
+    id: 3,
+    title: 'zomato-ai-pipeline',
+    description: 'An end-to-end data engineering project. Raw Zomato-style CSVs in S3 are loaded into Snowflake, modeled with dbt, orchestrated daily by Airflow 3 on Docker, and enriched with Gemini-based review analysis. Two Streamlit apps sit on top: a text-to-SQL assistant and a chat over customer reviews.',
+    tags: ['AWS S3', 'Snowflake', 'dbt', 'Airflow', 'Docker', 'Gemini', 'Streamlit'],
+    color: 'from-emerald-400 to-teal-600',
+    github: 'https://github.com/Mohit555000/zomato-ai-pipeline',
   }
 ];
 

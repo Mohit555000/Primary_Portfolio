@@ -31,7 +31,7 @@ const Projects = () => {
             Featured <span className="text-accent">Work</span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto px-4">
-            An AI-powered interview experience built to make realistic, role-specific practice more accessible
+            A selection of projects spanning AI applications and cloud data engineering pipelines
           </p>
         </motion.div>
         

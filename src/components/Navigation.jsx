@@ -24,7 +24,14 @@ const Navigation = () => {
     };
   }, [isMobileMenuOpen]);
   
-  const navItems = ['About', 'Projects', 'Education', 'Contact'];
+  const navItems = [
+    { label: 'About', id: 'about' },
+    { label: 'Projects', id: 'projects' },
+    { label: 'Certifications', id: 'certifications' },
+    { label: 'Education', id: 'education' },
+    { label: 'Testimonials', id: 'testimonials' },
+    { label: 'Contact', id: 'contact' },
+  ];
   
   const handleNavClick = () => {
     setIsMobileMenuOpen(false);
@@ -50,11 +57,11 @@ const Navigation = () => {
           <div className="hidden md:flex gap-8">
             {navItems.map((item) => (
               <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
+                key={item.id}
+                href={`#${item.id}`}
                 className="text-sm font-medium text-primary hover:text-accent transition-colors"
               >
-                {item}
+                {item.label}
               </a>
             ))}
           </div>
@@ -84,12 +91,12 @@ const Navigation = () => {
             <div className="flex flex-col p-6 pt-20 gap-1">
               {navItems.map((item) => (
                 <a
-                  key={item}
-                  href={`#${item.toLowerCase()}`}
+                  key={item.id}
+                  href={`#${item.id}`}
                   className="text-base font-medium text-primary hover:text-accent py-3 px-3 rounded-lg hover:bg-gray-50 transition-colors"
                   onClick={handleNavClick}
                 >
-                  {item}
+                  {item.label}
                 </a>
               ))}
             </div>
